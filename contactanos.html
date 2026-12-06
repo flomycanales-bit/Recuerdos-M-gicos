@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contáctanos | Recuerdos Mágicos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="pagina-interior">
+    <header class="site-header">
+        <a class="marca" href="index.html" aria-label="Recuerdos Mágicos, inicio"><span class="marca-icono" aria-hidden="true">✿</span><span>Recuerdos <strong>Mágicos</strong></span></a>
+        <nav class="menu" aria-label="Navegación principal"><ul>
+            <li><a href="index.html">Inicio</a></li><li><a href="catalogo.html">Catálogo</a></li><li><a class="seleccionado" aria-current="page" href="contactanos.html">Contáctanos</a></li>
+        </ul></nav>
+    </header>
+    <main>
+        <section class="interior-hero"><span class="seccion-etiqueta">ESTAMOS PARA AYUDARTE</span><h1>Hablemos de tu <span>próximo recuerdo</span></h1><p>Cuéntanos qué tienes en mente. Nos encantará ayudarte a crear algo especial.</p></section>
+        <section class="contacto-layout">
+            <aside class="contacto-info"><span class="seccion-etiqueta">CONTACTO DIRECTO</span><h2>Con gusto te atendemos</h2><p>Comunícate con nuestro equipo para resolver tus dudas o personalizar tu pedido.</p>
+                <article class="dato-contacto"><span class="dato-icono" aria-hidden="true">⌖</span><div><strong>Visítanos</strong><span>Ate-Vitarte, calle 15</span></div></article>
+                <article class="dato-contacto"><span class="dato-icono" aria-hidden="true">✉</span><div><strong>Escríbenos</strong><span>recuerdosmagicos.com.pe</span></div></article>
+                <article class="dato-contacto"><span class="dato-icono" aria-hidden="true">☎</span><div><strong>Llámanos</strong><span>956 254 689 · 900 003 558</span></div></article>
+                <div class="asesores"><span class="seccion-etiqueta">NUESTRO EQUIPO</span><p><strong>Asesor 1</strong><span>Atención personalizada</span></p><p><strong>Asesor 2</strong><span>Atención personalizada</span></p></div>
+            </aside>
+            <form class="formulario-contacto" onsubmit="enviarConsulta(); return false;"><span class="seccion-etiqueta">FORMULARIO DE CONSULTA</span><h2>¿Cómo podemos ayudarte?</h2><p class="formulario-ayuda">Completa tus datos y te responderemos pronto.</p><div class="campo"><label for="nombreCliente">Tu nombre</label><input type="text" id="nombreCliente" placeholder="¿Cómo te llamas?" autocomplete="name" required></div><div class="campo"><label for="consultaCliente">Cuéntanos tu consulta</label><textarea id="consultaCliente" rows="5" placeholder="Escribe aquí los detalles de tu idea o pedido..." required></textarea></div><div class="acciones-formulario"><button class="boton-principal" type="submit">Enviar consulta <span aria-hidden="true">→</span></button><button class="boton-secundario" type="button" onclick="limpiarConsulta()">Limpiar</button></div><output class="resultado-formulario" id="resultadoConsulta" aria-live="polite"></output></form>
+        </section>
+        <section class="mapa-seccion"><div><span class="seccion-etiqueta">DÓNDE ENCONTRARNOS</span><h2>Estamos cerca de ti</h2></div><img src="imagenes/mapa.jpg" alt="Mapa de ubicación de Recuerdos Mágicos en Ate-Vitarte"></section>
+    </main>
+    <footer class="pie-inicio">Recuerdos Mágicos <span aria-hidden="true">♥</span> Detalles que cuentan historias</footer>
+    <script src="script.js"></script>
+</body>
+</html>
