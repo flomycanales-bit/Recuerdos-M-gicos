@@ -125,7 +125,12 @@ body.pagina-inicio {
 .hero-nota span { margin-right: 6px; color: #e1ad5f; }
 .hero-foto-wrap { position: relative; width: min(100%, 540px); justify-self: center; display: flex; align-items: center; justify-content: center; }
 .hero-halo { position: absolute; inset: 7% -5% -5% 7%; border-radius: 48% 52% 43% 57% / 53% 43% 57% 47%; background: #f2d9df; transform: rotate(-5deg); }
-.hero-foto { position: relative; display: block; width: 100%; height: auto; max-height: 390px; aspect-ratio: 3 / 2; object-fit: contain; object-position: center; margin: 0 auto; background: white; border: 9px solid white; border-radius: 20px; box-shadow: 0 20px 55px #533c4624; }
+.hero-foto { position: relative; display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain; object-position: center; margin: 0 auto; background: transparent; border: 7px solid #fff; border-radius: 20px; box-shadow: 0 20px 55px #533c4624; animation: hero-foto-crece 3.2s ease-in-out infinite alternate; }
+@keyframes hero-foto-crece {
+    from { transform: scale(1); border-color: #fff; box-shadow: 0 12px 35px #c65d7550, 0 0 12px #fff; }
+    to { transform: scale(1.055); border-color: #ffd5e1; box-shadow: 0 18px 48px #c65d7590, 0 0 26px #ff9fba; }
+}
+@media (prefers-reduced-motion: reduce) { .hero-foto { animation: none; } }
 .hero-sello { position: absolute; right: -15px; bottom: -23px; width: 112px; height: 112px; display: flex; flex-direction: column; align-items: center; justify-content: center; color: white; background: var(--rosa); border: 5px solid var(--suave); border-radius: 50%; transform: rotate(8deg); box-shadow: 0 8px 22px #533c4620; }
 .hero-sello span:first-child { font-size: 12px; }.hero-sello strong { font-family: 'Playfair Display', Georgia, serif; font-size: 17px; }.hero-sello span:last-child { margin-top: 2px; font-size: 13px; }
 .hero-destello { position: absolute; color: #e3b35e; }.destello-uno { top: 13%; right: 7%; font-size: 33px; }.destello-dos { bottom: 12%; left: 48%; color: #d68c9c; font-size: 28px; }
@@ -147,7 +152,7 @@ body.pagina-inicio {
     .marca { font-size: 17px; }.pagina-inicio .menu ul { gap: 0; }.pagina-inicio .menu li a { padding: 9px 14px; font-size: 13px; }
     .hero-inicio { padding: 54px 26px 67px; grid-template-columns: 1fr; gap: 37px; text-align: center; }
     .hero-contenido { margin: 0 auto; }.hero-inicio h1 { font-size: clamp(40px, 10vw, 58px); letter-spacing: -1.5px; }.hero-contenido > p { margin: auto; font-size: 15px; }
-    .hero-foto-wrap { width: min(100%, 500px); }.hero-foto { width: 100%; max-height: 340px; aspect-ratio: 3 / 2; }.hero-sello { right: -7px; width: 96px; height: 96px; }
+    .hero-foto-wrap { width: min(100%, 500px); }.hero-foto { width: 100%; max-height: none; aspect-ratio: auto; }.hero-sello { right: -7px; width: 96px; height: 96px; }
     .destello-uno { top: 3%; right: 7%; }.destello-dos { display: none; }
     .bienvenida { padding: 58px 24px; }.beneficios { grid-template-columns: 1fr; gap: 17px; max-width: 360px; margin: 30px auto 0; }
     .productos-inicio { padding: 53px 22px 60px; }.productos-encabezado { align-items: start; }.productos-encabezado > a { margin-top: 23px; white-space: nowrap; }.productos-grid { grid-template-columns: 1fr; max-width: 440px; }.producto-card img { height: 250px; }
